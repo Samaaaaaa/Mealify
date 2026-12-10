@@ -439,3 +439,31 @@ textarea{
   .navbar-nav .nav-link { padding: 0.35rem 0.6rem !important; }
   .navbar-collapse { flex-basis: 100%; }
 }
+
+/* phone layout fixes */
+@media (max-width: 767.98px) {
+  #footer .container.d-flex {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  #footer .first,
+  #footer .first.px-5 {
+    width: 100%;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  #footer .first .d-flex {
+    flex-wrap: wrap;
+    gap: .5rem;
+  }
+  #footer input {
+    min-width: 0;
+    flex: 1 1 12rem;
+  }
+  #footer .btn {
+    flex: 0 0 auto;
+  }
+  #footer ul {
+    padding-left: 0;
+  }
+}
