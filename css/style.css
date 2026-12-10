@@ -21,13 +21,16 @@
 
 .home{
     background-color: #eeeeee;
-    height: 100vh;
+    min-height: 100vh;
+    height: auto;
 }
 
 .home .container{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    row-gap: 2rem;
 }
 
 .home h2 {
@@ -44,7 +47,15 @@
     color: rgb(79, 79, 90);
 }
 
+.home button{
+    background: transparent;
+    border: 0;
+    padding: 0;
+}
+
 .home button .bg{
+    display: inline-block;
+    white-space: nowrap;
     background-color: #ce1212;
     color: white;
     padding: 0.625rem 1.5625rem;
@@ -371,3 +382,53 @@ textarea{
 
 
 
+
+
+/* ---------- phone and small tablet ---------- */
+@media (max-width: 768px) {
+  .home .container {
+    flex-direction: column-reverse;
+    justify-content: center;
+    text-align: center;
+    padding-top: 2rem !important;
+  }
+
+  .home h2 {
+    display: block;
+    font-size: clamp(30px, 9vw, 48px);
+    line-height: 1.15;
+    text-align: center;
+  }
+
+  .home h2 br,
+  .home p br {
+    display: none;
+  }
+
+  .home p.lead {
+    padding: 0.5rem 0 !important;
+  }
+
+  .home .d-flex {
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .home .d-flex > .ms-5 {
+    margin-left: 0 !important;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .videoBtn {
+    white-space: nowrap;
+  }
+
+  .picture {
+    margin: 0 auto !important;
+    max-width: 340px;
+  }
+}
